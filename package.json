@@ -1,0 +1,16 @@
+{
+  "name": "dcs_livery_packager",
+  "version": "2.0.0",
+  "description": "A command line tool to build DCS ready livery packages from a simple folder structure and a config file.",
+  "main": "",
+  "scripts": {},
+  "keywords": [
+    "DCS",
+    "livery",
+    "packager",
+    "tool"
+  ],
+  "author": "Michael Ambrozaitis",
+  "license": "MIT",
+  "packageManager": "pnpm@10.29.3"
+}
